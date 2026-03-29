@@ -153,7 +153,7 @@ cd notification-service
 
 ---
 
-## 🧪 Testing the System
+## Testing the System
 
 1. Open:
 
@@ -198,13 +198,13 @@ Email sent: Your order for item itemA has been confirmed!
 
 ---
 
-## 🎯 Conclusion
+## Conclusion
 
 This project successfully demonstrates how microservices can communicate asynchronously using events and a message broker.
 
 By implementing producers and multiple consumers, the system achieves loose coupling, improved scalability, and better separation of concerns compared to a traditional monolithic architecture.
 
-## 📸 System Evidence
+## System Evidence
 
 ### Swagger UI
 ![Swagger](images/swagger.png)
